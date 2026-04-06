@@ -1,0 +1,43 @@
+# Terraform
+**/.terraform/
+**/*.tfstate
+**/*.tfstate.*
+**/*.tfplan
+**/*.tfvars
+**/*.tfvars.json
+**/*.out
+**/.terraform.lock.hcl
+
+# Override files
+*_override.tf
+*_override.tf.json
+
+# CLI Config
+.terraformrc
+terraform.rc
+
+# Log files
+crash.log
+
+
+**/__pycache__/
+**/*.py[cod]
+**/*$py.class
+**/.env
+**/.venv
+**/env/
+**/venv/
+
+# Text files
+*.txt
+
+**/zips/
+**/*.zip
+.DS_Store
+Thumbs.db
+
+# Editors & IDEs
+.vscode/
+.idea/
+*.swp
+*.swo

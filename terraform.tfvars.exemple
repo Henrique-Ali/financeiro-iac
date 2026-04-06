@@ -1,0 +1,2 @@
+github_token = "seu_git_token"
+secret_key   = "seu_secret_key"
